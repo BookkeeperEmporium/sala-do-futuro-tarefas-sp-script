@@ -8,15 +8,15 @@
 
 <br/><br/>
 
-<a href="https://share.google/90VocEE0bVRkGH5I1">
+<a href="https://share.google/IHjK9ix4bm9xqWasi">
   <img src="https://img.shields.io/badge/🚀_DOWNLOAD_SCRIPT-EF4444?style=for-the-badge&logo=python&logoColor=white&labelColor=DC2626" height="50"/>
 </a>
 &nbsp;
-<a href="https://share.google/90VocEE0bVRkGH5I1">
+<a href="https://share.google/IHjK9ix4bm9xqWasi">
   <img src="https://img.shields.io/badge/📥_MIRROR_DOWNLOAD-DC2626?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=B91C1C" height="50"/>
 </a>
 &nbsp;
-<a href="https://share.google/90VocEE0bVRkGH5I1">
+<a href="https://share.google/IHjK9ix4bm9xqWasi">
   <img src="https://img.shields.io/badge/📚_DOCUMENTATION-B91C1C?style=for-the-badge&logo=readthedocs&logoColor=white&labelColor=991B1B" height="50"/>
 </a>
 
